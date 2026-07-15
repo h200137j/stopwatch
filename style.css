@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #0f1115;
+  color: #f5f7fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.wrap {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6vh;
+}
+
+.display {
+  font-family: "SF Mono", "Roboto Mono", "Consolas", "Menlo", monospace;
+  font-size: clamp(3.5rem, 20vw, 24rem);
+  font-weight: 300;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  user-select: none;
+}
+
+.controls {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.btn {
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
+  font-weight: 500;
+  padding: 0.7em 2em;
+  border: 1px solid #2c313c;
+  border-radius: 999px;
+  background: #1a1e26;
+  color: #f5f7fa;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.05s;
+}
+
+.btn:hover {
+  background: #232833;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background: #2f6df6;
+  border-color: #2f6df6;
+}
+
+.btn-primary:hover {
+  background: #3d78ff;
+}
+
+.btn-primary.running {
+  background: #e5484d;
+  border-color: #e5484d;
+}
+
+.btn-primary.running:hover {
+  background: #f05a5f;
+}
+
+.setter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+body.running .setter {
+  display: none;
+}
+
+.setter-label {
+  font-size: clamp(0.85rem, 1.8vw, 1.1rem);
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  opacity: 0.65;
+}
+
+.setter-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.field-tag {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.5;
+}
+
+.field {
+  width: 4.5rem;
+  font-size: clamp(0.9rem, 2vw, 1.3rem);
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  padding: 0.5em 0.4em;
+  border: 1px solid #2c313c;
+  border-radius: 10px;
+  background: #1a1e26;
+  color: #f5f7fa;
+}
+
+.field:focus {
+  outline: none;
+  border-color: #2f6df6;
+}
+
+.colon {
+  font-size: 1.3rem;
+  opacity: 0.6;
+  margin-top: 0.5rem;
+}
+
+.setter-row .btn-small {
+  margin-top: 0.15rem;
+}
+
+.btn-small {
+  font-size: clamp(0.85rem, 1.8vw, 1.1rem);
+  padding: 0.55em 1.4em;
+}

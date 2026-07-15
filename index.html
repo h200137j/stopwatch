@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stopwatch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <div id="display" class="display">00:00.000</div>
+    <div class="controls">
+      <button id="startStop" class="btn btn-primary">Start</button>
+      <button id="reset" class="btn">Reset</button>
+    </div>
+    <div class="setter">
+      <label for="setMin" class="setter-label">Set start time</label>
+      <div class="setter-row">
+        <div class="field-group">
+          <input id="setMin" class="field" type="number" min="0" placeholder="00" value="0">
+          <span class="field-tag">min</span>
+        </div>
+        <span class="colon">:</span>
+        <div class="field-group">
+          <input id="setSec" class="field" type="number" min="0" max="59" placeholder="00" value="0">
+          <span class="field-tag">sec</span>
+        </div>
+        <button id="setStart" class="btn btn-small">Set start</button>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
